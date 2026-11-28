@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [BoringLLMs](https://boringllms.com/): 中英双语大模型社区真实体验评价与对比目录（Bilingual community review directory for comparing everyday coding, writing, and reasoning experiences across major LLMs）.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
