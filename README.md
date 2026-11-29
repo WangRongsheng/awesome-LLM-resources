@@ -329,6 +329,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
     <b><a href="#Contents">↥ back to top</a></b>
 </div>
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor): 开源白板课程播放器与结构化绘图模型评测，公开回放真实输出及错误；评测由维护者发布，不代表独立课堂效果验证，生成新课程需自备 API Key。
 ## 体验 Usage
 
 1. [LM Arena](https://lmarena.ai/zh)
