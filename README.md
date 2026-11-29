@@ -608,6 +608,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 29. [MiniMax-H3 (`🔥`)](https://huggingface.co/MiniMaxAI/MiniMax-H3)
 30. [MAGI-2-preview](https://huggingface.co/sand-ai/MAGI-2-preview)
 31. [LTX-2.5 (`🔥`)](https://huggingface.co/Lightricks/LTX-2.5)
+32. [MAGI-2 (`🔥`)](https://sand.ai/blog/magi-2)
 
 #### 编辑
 
@@ -673,6 +674,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - Ming-Image-0.1: https://huggingface.co/inclusionAI/Ming-Image-0.1-Design
 - MiniMax-H3-Image: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
 - MOSS-Image: https://github.com/openmoss/moss-image
+- Ming-Image-0.2-Design: https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 
 #### 编辑
 
