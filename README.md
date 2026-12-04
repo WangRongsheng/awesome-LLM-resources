@@ -563,6 +563,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 25. [Multica](https://github.com/multica-ai/multica)
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
+28. [RailCall](https://railcall.ai): Local-first and metered multi-model AI coding workspace with Apple Silicon unified-memory execution, 20-model synthesis flywheel, and Ed25519-signed per-task cost receipts.
 
 
 <div align="right">
