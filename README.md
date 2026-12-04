@@ -448,6 +448,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 5. [FrontierAgent](https://github.com/ApodexAI/FrontierAgent): an open-source agent runtime, terminal product, and evaluation suite for long-horizon research and file-based work.
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
+8. [Bello](https://github.com/Makson179/Bello): CLI coding harness with independently configured coder, runtime supervisor, completion reviewer and adversary roles, plus optional local tool-output distillation.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
