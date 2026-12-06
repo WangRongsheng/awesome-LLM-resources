@@ -438,6 +438,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 51. [Hindsight](https://github.com/vectorize-io/hindsight): State-of-the-art long-term memory for AI agents by Vectorize. Open-source, self-hostable, with integrations for LangChain, CrewAI, LlamaIndex, MCP, and more.
 52. [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh): The AI Agent Workforce Platform. Self-hostable multi-agent orchestration with remote AI workstations (AgentPods), PTY sandbox + git worktree isolation, channels-based agent collaboration, built-in Kanban, and per-pod MCP server. Supports Claude Code, Codex CLI, Gemini CLI, Aider, OpenCode.
 53. [BitFun](https://github.com/GCWing/BitFun): Open-source agentic development environment with a Rust/Tauri desktop app and CLI for coding, research, office work, browser and desktop automation, extensible through MCP, Skills, and custom agents.
+54. [GlobalVisions Agent Data MCP](https://github.com/lrnzsp/globalvisions-agent-data-mcp): Open-source MCP server (`pip install globalvisions-mcp`), CLI, and REST/OpenAPI gateway providing structured AI agent feeds across SEC EDGAR filings, GDELT geopolitical risk, EU/US sanctions, EU AI Act classification, SBOM CVE auditing, and `llms.txt` readiness checks ([live docs](https://globalvisions.it/agent-data/)).
 
 #### Harness
 
