@@ -390,6 +390,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 4. [AgentGPT](https://github.com/reworkd/AgentGPT): Assemble, configure, and deploy autonomous AI Agents in your browser.
 5. [XAgent](https://github.com/OpenBMB/XAgent): An Autonomous LLM Agent for Complex Task Solving.
 6. [MobileAgent](https://github.com/X-PLUG/MobileAgent): The Powerful Mobile Device Operation Assistant Family.
+6.5. [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next): 开源 Android 10–16 System-0 手机智能体与两万字论文同仓发布（Rust 2024 + ARM64 汇编 + Kotlin，Apache-2.0，当前不支持鸿蒙）。主打极速与极省 Token：首次 10 步任务压缩至 3.82s（省 90.7% Token），System-0 结晶复用 0.145s 且 0 云端 Token；1:1 后台独立虚拟屏、BYOK/Ollama 与零依赖 Rust MCP Server。
 7. [Lagent](https://github.com/InternLM/lagent): A lightweight framework for building LLM-based agents.
 8. [Qwen-Agent](https://github.com/QwenLM/Qwen-Agent): Agent framework and applications built upon Qwen2, featuring Function Calling, Code Interpreter, RAG, and Chrome extension.
 9. [LinkAI](https://link-ai.tech/portal): 一站式 AI 智能体搭建平台
