@@ -1093,6 +1093,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 36. [Implementation of all RAG techniques in a simpler way.](https://github.com/FareedKhan-dev/all-rag-techniques)
 37. [Theoretical Machine Learning: A Handbook for Everyone](https://www.tengjiaye.com/mlbook.html)
 38. [鱼皮的 Vibe Coding 零基础教程](https://github.com/liyupi/ai-guide)
+39. [CloudGPU 大模型显存计算器（GPU VRAM Calculator）](https://cloudgpu.app/zh/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4): 覆盖 100 个大模型的显存估算工具，按 Hugging Face 模型配置计算权重、KV 缓存与运行时开销（含推理/QLoRA/LoRA/全参微调及每模型独立页，免注册）
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
