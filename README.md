@@ -448,6 +448,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 5. [FrontierAgent](https://github.com/ApodexAI/FrontierAgent): an open-source agent runtime, terminal product, and evaluation suite for long-horizon research and file-based work.
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
+8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
@@ -563,6 +564,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 25. [Multica](https://github.com/multica-ai/multica)
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
+28. [t3code](https://github.com/pingdotgg/t3code)
 
 
 <div align="right">
@@ -1045,6 +1047,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 56. [斯坦福CS146S: The Modern Software Developer](https://themodernsoftware.dev/)
 57. [Reinforcement Learning of Large Language Models](https://ernestryu.com/courses/RL-LLM.html)
 58. [MoE 训练终极手册](https://huggingface.co/spaces/fat-pig/moe-blogpost-zh#s-1)
+59. [《AI学》](https://github.com/aporiafox/AI-Xue)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
