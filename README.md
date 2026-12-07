@@ -1203,6 +1203,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [RepoForAI](https://repoforai.com): 开源 AI 仓库 6 小时趋势榜与工程选型目录，提供 SPDX 商用协议核验、商业替代对比、自适应 Star History SVG 徽章与免 Key 远程 MCP (`https://repoforai.com/mcp`)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
