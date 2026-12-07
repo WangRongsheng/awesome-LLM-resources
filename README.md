@@ -1489,6 +1489,7 @@ MCP工具聚合：
 36. [Beam Search快速理解及代码解析](https://www.cnblogs.com/nickchen121/p/15499576.html)
 37. [基于 transformers 的 generate() 方法实现多样化文本生成：参数含义和算法原理解读](https://blog.csdn.net/muyao987/article/details/125917234)
 38. [The Ultra-Scale Playbook: Training LLMs on GPU Clusters](https://huggingface.co/spaces/nanotron/ultrascale-playbook)
+39. [LLM Memory Calculator: VRAM and RAM by model, quantization and context length](https://nocthost.com/tools/llm-memory-calculator)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
