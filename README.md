@@ -649,6 +649,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
     <b><a href="#Contents">↥ back to top</a></b>
 </div>
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge)：通过 CLI / MCP 分析本地短视频结构，导出可编辑 VFML 项目与变体脚本；视频生成后端尚未完整集成。
 ## 图片 Image
 
 #### 生成
