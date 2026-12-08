@@ -1192,6 +1192,7 @@ MCP工具聚合：
 3. [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)
 4. [mcp.ad](https://mcp.ad/)
 5. [pulsemcp.com](https://www.pulsemcp.com/)
+6. [OLEG x402 Audit Tools (x402.fored.id)](https://x402.fored.id/) - 远程 Streamable-HTTP MCP 服务器 (`https://x402.fored.id/mcp`)，提供 61+ x402 Base USDC API 路由和 115+ MCP 工具（安全审计、DNS/TLS、供应链与 Web3 工具，支持免费预览与按次付费）
 6. [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 7. [glama.ai](https://glama.ai/mcp/servers)
 8. [mcp.composio.dev](https://mcp.composio.dev/)
