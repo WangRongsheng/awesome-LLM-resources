@@ -1232,6 +1232,7 @@ MCP工具聚合：
 16. [Agent Skill](https://agentskill.sh/)
 17. [mmx-cli](https://github.com/MiniMax-AI/cli)
 18. [cocoloop hub](https://hub.cocoloop.cn/)
+19. [IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp) — MIT 开源 AI Agent 支付 MCP 与 Skill（虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM、20,000+ 礼品卡，Ed25519 预付费隔离）
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
