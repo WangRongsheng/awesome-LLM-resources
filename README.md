@@ -226,6 +226,7 @@
 
 ## Agentic RL
 
+- [OLEG x402 Tools](https://x402.fored.id/) - Streamable HTTP MCP (`https://x402.fored.id/mcp`) & x402 v2 (Base USDC) server providing 174 zero-API-key security, DevSecOps, Web3, and GEO AI-readiness audit tools.
 - veRL (`🔥`): https://github.com/volcengine/verl
 - AReaL: https://github.com/inclusionAI/AReaL
 - slime (`🔥`): https://github.com/THUDM/slime
