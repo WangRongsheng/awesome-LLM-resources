@@ -297,6 +297,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
+58. [AI Relay](https://github.com/MoyuFamily/ai-relay): Lightweight MIT-licensed personal multi-relay AI API gateway unifying OpenAI (`/v1/chat/completions`, `/v1/responses`), Claude (`/v1/messages`), and Gemini Native (`/v1beta`) endpoints with Tier 1-2-3 cost routing, `429` cooldown, `402/401` key quarantine, unified balance probing, and a visual Admin Console.
 
 
 <div align="right">
