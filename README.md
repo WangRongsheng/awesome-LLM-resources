@@ -1203,6 +1203,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [Agent Nexus](https://agentnexus.app/) - 开放式智能体服务注册中心与实时可用性验证网络 / Open registry for MCP discovery and live health verification (https://github.com/Strategiumfinancepartner/AgentNexus)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
