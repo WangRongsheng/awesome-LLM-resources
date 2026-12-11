@@ -297,6 +297,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
+58. [llm-api-pricing-2027 / CalcTokens](https://github.com/ADDICTOR/llm-api-pricing-2027): Open-source 2026–2027 LLM API pricing JSON dataset and zero-dependency Python CLI cost estimator (prompt caching, 100K/200K context cliffs, CI budget guards), plus a free client-side [LLM API, Cloud GPU & VRAM calculator](https://calctokens.com).
 
 
 <div align="right">
