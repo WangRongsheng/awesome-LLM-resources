@@ -1101,7 +1101,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 ## 论文 Paper
 
 > [!NOTE]
-> 🤝[Huggingface Daily Papers](https://huggingface.co/papers)、[Cool Papers](https://papers.cool/)、[ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained)
+> 🤝[Huggingface Daily Papers](https://huggingface.co/papers)、[Cool Papers](https://papers.cool/)、[ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained)、[Paper Notes](https://github.com/zhaoyang97/Paper-Notes)
 
 1. [Hermes-3-Technical-Report](https://nousresearch.com/wp-content/uploads/2024/08/Hermes-3-Technical-Report.pdf)
 2. [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
