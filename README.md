@@ -297,6 +297,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
+58. [UNCODE](https://github.com/NEUIR/Uncode): Training-free decoding bias calibration for masked diffusion language models using positional-trajectory and content-informativeness priors.
 
 
 <div align="right">
@@ -324,6 +325,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [EC²-Bench (EC2-Bench)](https://github.com/OpenBMB/EC2-Bench): Benchmark and systematic analysis of edge-cloud collaboration in long-horizon LLM agent execution across 128 executable digital-workspace tasks measuring task performance, cloud cost, and privacy exposure.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
@@ -377,6 +379,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 33. [XRAG](https://github.com/DocAILab/XRAG): a benchmarking framework designed to evaluate the foundational components of advanced Retrieval-Augmented Generation (RAG) systems.
 34. [Rankify](https://github.com/DataScienceUIBK/rankify): A Comprehensive Python Toolkit for Retrieval, Re-Ranking, and Retrieval-Augmented Generation.
 35. [RAG-Anything](https://github.com/HKUDS/RAG-Anything): All-in-One RAG System.
+36. [ParamMute](https://github.com/OpenBMB/ParamMute): Suppressing knowledge-critical mid-to-deep FFN layers with plug-and-play adaptation for faithful Retrieval-Augmented Generation, along with the CoFaithfulQA benchmark.
+37. [ExpandR](https://github.com/NEUIR/ExpandR): Unified LLM-augmented dense retrieval framework that jointly optimizes LLM-based query expansion via DPO and dense retriever training.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
