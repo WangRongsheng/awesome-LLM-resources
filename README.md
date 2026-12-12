@@ -219,6 +219,7 @@
 51. [NeMo AutoModel](https://github.com/NVIDIA-NeMo/Automodel): Pytorch Distributed native training library for LLMs/VLMs with OOTB Hugging Face support.
 52. [VeOmni](https://github.com/ByteDance-Seed/VeOmni): Scaling Any Modality Model Training with Model-Centric Distributed Recipe Zoo.
 53. [Soup](https://github.com/MakazhanAlpamys/Soup): One-config CLI for LLM post-training (SFT/DPO/GRPO/KTO/ORPO). Layer streaming trains an 8B model on a 4 GB laptop GPU by streaming the frozen base from host RAM one decoder layer at a time.
+54. [Prosode](https://github.com/jordan-gibbs/prosode): Open-source (MIT) writing-voice LoRA fine-tuning and inference pipeline on pre-RLHF Qwen3.5-9B-Base (~3 min from 20-200 real samples) with cleanroom filtering, NLI fact reranking, and MCP serving (local stdio + OAuth 2.1 Streamable HTTP).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
