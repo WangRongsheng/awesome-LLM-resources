@@ -449,6 +449,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
 8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
+9. [kwant](https://github.com/alexsergivan/kwant): Open-source (AGPL-3.0), self-hosted team of AI bots in one Rust binary: bots hand work to each other, run routines, and ask the user before risky steps like pushing code. Works with your own Claude/OpenAI/Codex logins or a local model.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
