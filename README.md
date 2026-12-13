@@ -335,6 +335,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 2. [Design Arena](https://www.designarena.ai/)
 3. [Vals AI](https://www.vals.ai/home) `evaluation`
 4. [蚂蚁数科](https://maas.antdigital.com/models)
+5. [unbottled.ai](https://unbottled.ai/?utm_source=github&utm_medium=awesome-list&utm_campaign=wangrongsheng-awesome-llm-resources) `uncensored`
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
