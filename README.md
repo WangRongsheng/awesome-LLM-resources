@@ -297,6 +297,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
+58. [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD): Private on-device AI for macOS, Windows and Linux: local model chat, image and video generation, file search, MCP tools, Whisper speech-to-text and an OpenAI-compatible local API. AGPL-3.0 core, optional paid Pro.
+59. [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM): Run GGUF models offline on iPhone and Android: chat, vision, Whisper speech-to-text and on-device Stable Diffusion. MIT, optional paid Pro.
 
 
 <div align="right">
