@@ -565,6 +565,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 28. [t3code](https://github.com/pingdotgg/t3code)
+29. [ThinCoder](https://github.com/xinbo-tech/thincoder): Open-source (MIT) CLI/VS Code/Desktop coding agent with a zero-dependency Node.js 24 SQLite multi-language static code/doc graph and independent review gates.
 
 
 <div align="right">
