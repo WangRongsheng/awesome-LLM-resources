@@ -449,6 +449,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
 8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
+9. [agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer): Deterministic scanner that finds reliability and safety gaps in AI agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph, CrewAI).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
