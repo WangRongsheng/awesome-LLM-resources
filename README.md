@@ -331,6 +331,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 
 ## 体验 Usage
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 1. [LM Arena](https://lmarena.ai/zh)
 2. [Design Arena](https://www.designarena.ai/)
 3. [Vals AI](https://www.vals.ai/home) `evaluation`
