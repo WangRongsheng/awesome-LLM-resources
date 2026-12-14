@@ -297,6 +297,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
+58. [KVBytePack](https://github.com/mynotwo/kvbytepack): Zero-dependency Python SDK, CLI, local dev proxy, and GitHub Action for detecting and fixing byte-level LLM prompt-cache breaks, modeling KV offload ROI, and running byte-exact KV compression.
 
 
 <div align="right">
@@ -438,6 +439,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 51. [Hindsight](https://github.com/vectorize-io/hindsight): State-of-the-art long-term memory for AI agents by Vectorize. Open-source, self-hostable, with integrations for LangChain, CrewAI, LlamaIndex, MCP, and more.
 52. [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh): The AI Agent Workforce Platform. Self-hostable multi-agent orchestration with remote AI workstations (AgentPods), PTY sandbox + git worktree isolation, channels-based agent collaboration, built-in Kanban, and per-pod MCP server. Supports Claude Code, Codex CLI, Gemini CLI, Aider, OpenCode.
 53. [BitFun](https://github.com/GCWing/BitFun): Open-source agentic development environment with a Rust/Tauri desktop app and CLI for coding, research, office work, browser and desktop automation, extensible through MCP, Skills, and custom agents.
+54. [AgentSight](https://github.com/eunomia-bpf/agentsight): Lightweight eBPF-based system-level observability and tracing tool for AI agents (Claude Code, Codex, Gemini CLI, OpenCode, etc.) that correlates TLS LLM traffic with process, file, and network events without SDK or proxy changes. ([Paper](https://arxiv.org/abs/2508.02736))
 
 #### Harness
 
