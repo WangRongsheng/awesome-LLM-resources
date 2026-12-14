@@ -564,7 +564,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 25. [Multica](https://github.com/multica-ai/multica)
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
-28. [t3code](https://github.com/pingdotgg/t3code)
+28. [t3code](https://github.com/pingdotgg/t3code) 29. [Super Agent](https://super-agent.team/): 一个常驻 AI 智能体，连接你所有的 Mac 和 Windows 电脑，在你自己的机器上运行 Claude Code 和 Codex，可通过网页、微信或 Telegram 下达任务。
 
 
 <div align="right">
