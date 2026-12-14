@@ -377,6 +377,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 33. [XRAG](https://github.com/DocAILab/XRAG): a benchmarking framework designed to evaluate the foundational components of advanced Retrieval-Augmented Generation (RAG) systems.
 34. [Rankify](https://github.com/DataScienceUIBK/rankify): A Comprehensive Python Toolkit for Retrieval, Re-Ranking, and Retrieval-Augmented Generation.
 35. [RAG-Anything](https://github.com/HKUDS/RAG-Anything): All-in-One RAG System.
+36. [CocoIndex](https://github.com/cocoindex-io/cocoindex): 面向 AI 的增量数据转换框架，用 Python 声明从数据源到目标（向量索引、数据库、知识图谱）的转换，Rust 引擎持续保持同步，只重新处理变化的部分。
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
