@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [Teleion Org Brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) — Revision-locked private Org Brain over remote OAuth 2.1 Streamable HTTP MCP (`https://app.teleionlabs.com/mcp/v1`) with deterministic HOLD verdicts on unapproved drafts.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
