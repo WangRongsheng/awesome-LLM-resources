@@ -645,6 +645,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - [DOVER](https://github.com/VQAssessment/DOVER): Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives.
 - [ArtiMuse](https://github.com/thunderbolt215/ArtiMuse): Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding.
 - [HyperFrames](https://github.com/heygen-com/hyperframes): Open-source (Apache 2.0) framework that renders HTML, CSS and JS animation to MP4 video, with a CLI and skills so coding agents such as Claude Code and Codex can create and edit videos.
+- [Magic Hour AI Media Skills](https://github.com/magichourhq/skills): Open-source (MIT) AI video, image, and audio generation and editing skills for Codex, Claude Code, and other coding agents via the Magic Hour MCP server or API.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
