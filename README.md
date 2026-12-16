@@ -1049,6 +1049,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 57. [Reinforcement Learning of Large Language Models](https://ernestryu.com/courses/RL-LLM.html)
 58. [MoE 训练终极手册](https://huggingface.co/spaces/fat-pig/moe-blogpost-zh#s-1)
 59. [《AI学》](https://github.com/aporiafox/AI-Xue)
+60. [Token2Agent：AI/LLM 学习路线](https://token2agent.com/zh-cn/): 免费中文课程，20 章从 Transformer、LLM API、RAG、评估一路到 MCP 与 AI Agent，每章有讲义、实践与自我检查（另有繁体中文与英文版）
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
