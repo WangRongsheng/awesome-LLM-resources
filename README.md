@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp): 免 API Key 的远程 Streamable HTTP (`https://mcpmails.com/mcp/physical`, 19 个工具) 与本地 stdio USPS 实体邮寄 MCP 服务器及 Agent Skill，支持明信片 ($1.99)、平信 ($2.49)、真实 Forever 邮票手写信 ($5.99)、挂号回执 ($12.99) 与 EDDM，走 Stripe Checkout 或 HTTP x402 Base USDC 结算（MIT）。
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
