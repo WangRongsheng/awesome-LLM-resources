@@ -438,6 +438,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 51. [Hindsight](https://github.com/vectorize-io/hindsight): State-of-the-art long-term memory for AI agents by Vectorize. Open-source, self-hostable, with integrations for LangChain, CrewAI, LlamaIndex, MCP, and more.
 52. [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh): The AI Agent Workforce Platform. Self-hostable multi-agent orchestration with remote AI workstations (AgentPods), PTY sandbox + git worktree isolation, channels-based agent collaboration, built-in Kanban, and per-pod MCP server. Supports Claude Code, Codex CLI, Gemini CLI, Aider, OpenCode.
 53. [BitFun](https://github.com/GCWing/BitFun): Open-source agentic development environment with a Rust/Tauri desktop app and CLI for coding, research, office work, browser and desktop automation, extensible through MCP, Skills, and custom agents.
+54. [Grip](https://gripui.com): 本地浏览器自动化 CLI 与 stdio MCP 服务，让智能体通过结构化页面快照和编号操作引用驱动你自己的 Chrome (CDP) 或 Firefox (WebDriver BiDi)，登录和验证码处可交还给人工。DOSAYGO 出品的商业产品，付费许可（Solo Dev $129/年，Pro Runner $499/年，无免费版）。 Local browser automation CLI and stdio MCP server for AI agents; paid commercial license from DOSAYGO ($129/yr Solo Dev, $499/yr Pro Runner, no free tier).
 
 #### Harness
 
