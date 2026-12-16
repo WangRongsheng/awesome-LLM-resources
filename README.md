@@ -335,6 +335,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 2. [Design Arena](https://www.designarena.ai/)
 3. [Vals AI](https://www.vals.ai/home) `evaluation`
 4. [蚂蚁数科](https://maas.antdigital.com/models)
+5. [NerfCheck](https://www.nerfcheck.com/) `evaluation`: Real-time community-based AI model and coding-harness nerf/degradation tracker (Opus, GPT, Gemini, Claude Code, Codex, Cursor) with 7-day same-hour median baselines, free JSON API, SVG badges, and CLI (`npx nerfcheck`).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
