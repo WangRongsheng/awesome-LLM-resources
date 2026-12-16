@@ -297,6 +297,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
+58. [ontide-llm-router](https://github.com/ontide-dev/ontide-llm-router): 零依赖、874 行纯 Node 20+ 本地 OpenAI/Anthropic SSE 故障切换与熔断路由，解决 Claude Code / OpenCode / Codex 的 429 限流与超时断流问题。
 
 
 <div align="right">
