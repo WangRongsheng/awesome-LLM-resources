@@ -160,6 +160,7 @@
 46. [DeepSeek-OCR-2](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2): Visual Causal Flow.
 47. [PaddleOCR-VL-1.5 (`🔥`)](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.5): Towards a Multi-Task 0.9B VLM for Robust In-the-Wild Document Parsing.
 48. [GLM-OCR](https://huggingface.co/zai-org/GLM-OCR): a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.
+49. [SnapKitLab](https://github.com/snapkitlab/snapkitlab): 100% client-side, MIT open-source OpenAI & Anthropic Batch JSONL to Excel/CSV converter with 3-file custom_id reconciliation and retry.jsonl export.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
