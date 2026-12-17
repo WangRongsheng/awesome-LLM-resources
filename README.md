@@ -1094,6 +1094,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 36. [Implementation of all RAG techniques in a simpler way.](https://github.com/FareedKhan-dev/all-rag-techniques)
 37. [Theoretical Machine Learning: A Handbook for Everyone](https://www.tengjiaye.com/mlbook.html)
 38. [鱼皮的 Vibe Coding 零基础教程](https://github.com/liyupi/ai-guide)
+39. [vLLM: install it and serve a model](https://www.systemdesign.academy/vllm)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
