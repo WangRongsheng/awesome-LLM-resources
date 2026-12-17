@@ -335,6 +335,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 2. [Design Arena](https://www.designarena.ai/)
 3. [Vals AI](https://www.vals.ai/home) `evaluation`
 4. [蚂蚁数科](https://maas.antdigital.com/models)
+5. [B2B GEO & AI Citation ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) `evaluation`: Free browser-local model estimating ARR pipeline, Google Ads CPC equivalents, and Generative Engine Optimization (GEO) citation ROI cleanly in client memory.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
