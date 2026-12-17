@@ -160,6 +160,7 @@
 46. [DeepSeek-OCR-2](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2): Visual Causal Flow.
 47. [PaddleOCR-VL-1.5 (`🔥`)](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.5): Towards a Multi-Task 0.9B VLM for Robust In-the-Wild Document Parsing.
 48. [GLM-OCR](https://huggingface.co/zai-org/GLM-OCR): a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.
+49. [OpenDocKit](https://github.com/hyeonsang010716/OpenDocKit): converts PDF, Office, HWP/HWPX, EPUB, HTML and email (26 formats) into clean, LLM-ready Markdown on a CPU, with no model or GPU; keeps merged cells, borderless tables and multi-column reading order.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
