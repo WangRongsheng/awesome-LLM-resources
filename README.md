@@ -645,6 +645,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - [DOVER](https://github.com/VQAssessment/DOVER): Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives.
 - [ArtiMuse](https://github.com/thunderbolt215/ArtiMuse): Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding.
 - [HyperFrames](https://github.com/heygen-com/hyperframes): Open-source (Apache 2.0) framework that renders HTML, CSS and JS animation to MP4 video, with a CLI and skills so coding agents such as Claude Code and Codex can create and edit videos.
+- [GenMagic](https://genmagic.co/mcp): OpenAI-compatible REST API and open-source MIT MCP server ([genmagic-mcp](https://github.com/yumaheymans/genmagic-mcp)) for pay-as-you-go video (Veo 3.1, Seedance 2.5, Wan 3.0, HappyWan), image (Nano Banana 3, FLUX 3, Seedream 5.5), music (Lyria 4), and speech generation on one balance.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
