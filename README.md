@@ -453,6 +453,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
 </div>
+9. [apify-b2b-rag-mcp-server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server): 零依赖 9 合 1 网页抓取、SEC 美股 XBRL 财报、arXiv/PubMed 论文与 OpenAPI 文档结构化 RAG 分块 MCP Server（支持 `uvx` / `npx` 一键免克隆接入 Claude / Cursor）。
 
 ## 研究 Research
 
