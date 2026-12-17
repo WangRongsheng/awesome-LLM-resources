@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench): Zero-dependency Node.js 18+ CLI for verifying OpenAI- and Anthropic-compatible LLM gateway TTFT, streaming SSE integrity, key-scoped model allowlists (`GET /v1/models`), and HTTP 429/529 Pre-TTFT failover classification, paired with sanitized config templates for Claude Code, Codex CLI, and DeepSeek Harness.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
