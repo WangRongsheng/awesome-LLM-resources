@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [Suprsonic MCP](https://suprsonic.ai/mcp): Unified 26-tool remote MCP server and HTTP 402 pay-per-call gateway (web search, scraping, Google Maps, video download, transcription, TTS, image generation, and B2B enrichment) behind one API key or keyless x402/MPP.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
