@@ -18,7 +18,7 @@
 
 #### 📢友情赞助
 
-<table>
+<!-- <table>
 <tr>
 <td width="180"><a href="https://go.apimart.ai/gh-awesome-llm-resources"><img src="assets/cache/D86EFC7485D763E251A5C1674E110AE5.png" alt="Infistar.cc" width="150"></a></td>
 <td>感谢 Infistar.cc 无限星河 赞助本项目！</br>
@@ -29,7 +29,7 @@
 
 </br>🎁 专属福利：通过 [<a href="https://www.infistar.cc/register?aff=W8XCMZ49&ref_source=link">专属推广链接</a>] 注册即可领取 5 美元等值测试额度 / 首充专属优惠，快速接入并开始调用！</td>
 </tr>
-</table>
+</table> -->
 
 <!-- <table>
 <tr>
@@ -447,6 +447,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 4. [PenguinHarness](https://github.com/Prism-Shadow/penguin-harness): Your Automated Agent Builder, Right on Your Desktop / Server.
 5. [FrontierAgent](https://github.com/ApodexAI/FrontierAgent): an open-source agent runtime, terminal product, and evaluation suite for long-horizon research and file-based work.
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
+7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
+8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
@@ -562,6 +564,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 25. [Multica](https://github.com/multica-ai/multica)
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
+28. [t3code](https://github.com/pingdotgg/t3code)
 
 
 <div align="right">
@@ -607,6 +610,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 29. [MiniMax-H3 (`🔥`)](https://huggingface.co/MiniMaxAI/MiniMax-H3)
 30. [MAGI-2-preview](https://huggingface.co/sand-ai/MAGI-2-preview)
 31. [LTX-2.5 (`🔥`)](https://huggingface.co/Lightricks/LTX-2.5)
+32. [MAGI-2 (`🔥`)](https://sand.ai/blog/magi-2)
 
 #### 编辑
 
@@ -640,6 +644,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - [PySceneDetect](https://github.com/Breakthrough/PySceneDetect): Python and OpenCV-based scene cut/transition detection program & library.
 - [DOVER](https://github.com/VQAssessment/DOVER): Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives.
 - [ArtiMuse](https://github.com/thunderbolt215/ArtiMuse): Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding.
+- [HyperFrames](https://github.com/heygen-com/hyperframes): Open-source (Apache 2.0) framework that renders HTML, CSS and JS animation to MP4 video, with a CLI and skills so coding agents such as Claude Code and Codex can create and edit videos.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
@@ -672,6 +677,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - Ming-Image-0.1: https://huggingface.co/inclusionAI/Ming-Image-0.1-Design
 - MiniMax-H3-Image: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
 - MOSS-Image: https://github.com/openmoss/moss-image
+- Ming-Image-0.2-Design: https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 
 #### 编辑
 
@@ -1042,7 +1048,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 56. [斯坦福CS146S: The Modern Software Developer](https://themodernsoftware.dev/)
 57. [Reinforcement Learning of Large Language Models](https://ernestryu.com/courses/RL-LLM.html)
 58. [MoE 训练终极手册](https://huggingface.co/spaces/fat-pig/moe-blogpost-zh#s-1)
-59. [Inference Academy: Inference Engineering](https://inferenceacademy.com/inference-engineering): A staged course on serving LLMs fast and cheaply: roofline maths, vLLM and SGLang internals, quantisation, speculative decoding, multi-GPU parallelism and benchmarking, with animated diagrams and free lessons in every stage.
+59. [《AI学》](https://github.com/aporiafox/AI-Xue)
+60. [Inference Engineering: Hands-On](https://inferenceacademy.com/courses/inference-eng): A self-paced course on serving LLMs fast and cheaply: roofline maths, vLLM and SGLang internals, quantisation, speculative decoding, multi-GPU parallelism and benchmarking, with hands-on labs. Partly free.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
