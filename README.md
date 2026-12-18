@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [XChips](https://xchips.org/): Open, physics-calibrated (2.00% MAPE Roofline) edge AI chip LLM benchmark across 82 SoCs/NPUs × 15 models (Qwen3.5 Hybrid GatedDeltaNet, Gemma 4 E2B, 35B MoE) — [GitHub](https://github.com/Shiyao-Huang/hardware-arena).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
