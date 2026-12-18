@@ -1049,6 +1049,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 57. [Reinforcement Learning of Large Language Models](https://ernestryu.com/courses/RL-LLM.html)
 58. [MoE 训练终极手册](https://huggingface.co/spaces/fat-pig/moe-blogpost-zh#s-1)
 59. [《AI学》](https://github.com/aporiafox/AI-Xue)
+60. [Inference Engineering: Hands-On](https://inferenceacademy.com/courses/inference-eng): A self-paced course on serving LLMs fast and cheaply: roofline maths, vLLM and SGLang internals, quantisation, speculative decoding, multi-GPU parallelism and benchmarking, with hands-on labs. Partly free.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
