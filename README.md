@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [MaxGrowth AI Visibility Test](https://maxgrowth.ai/en/research/ai-visibility-test.html): Free, no-login Generative Engine Optimization (GEO) benchmark and prompt-level AI citation evaluation tool measuring brand visibility across ChatGPT, Perplexity, Gemini, and AI search engines.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
