@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [indian-statute-mcp](https://github.com/kinverylong-ai/indian-statute-mcp) - Zero-dependency offline Node.js STDIO MCP server (Official MCP Registry `v1.1.1`, Glama Grade A) for Indian DPDP Act 2023, IT Act 2000 & MSMED Act 2006 statutory lookup.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
