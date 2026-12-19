@@ -335,6 +335,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 2. [Design Arena](https://www.designarena.ai/)
 3. [Vals AI](https://www.vals.ai/home) `evaluation`
 4. [蚂蚁数科](https://maas.antdigital.com/models)
+5. [CheaperTokens](https://cheapertokens.com): 开源数据驱动的 AI LLM API 比价基准、提示词缓存计算器与 15 分钟双区探活看板（覆盖 27 家官方及多模型网关、23 款旗舰模型，附每日 JSON/CSV 快照仓 [cheapertokens-index](https://github.com/lauzhihao/cheapertokens-index) 与免费 6 项 API 验真工具）。
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
