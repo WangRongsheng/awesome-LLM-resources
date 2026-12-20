@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp): Zero-dependency read-only MCP server (MIT, Official MCP Registry `io.github.suzhe-ai/ai-pricing-mcp` v1.3.0, remote Streamable HTTP `https://suzhe.ai/mcp` + stdio) for 2026 AI subscription vs. API break-even math, 15-min live service status, and 10-code payment/Codex 429 diagnostics.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
