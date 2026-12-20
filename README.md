@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [ClickHouse Loom](https://github.com/ClickHouse/loom): Apache-2.0 self-hosted context plane and MCP server for coding agents (Claude Code, Codex, Cursor, Gemini CLI) that links memory, indexed code, docs, and decisions on one server and flags stale memories when code changes.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
