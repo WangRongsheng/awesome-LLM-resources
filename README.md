@@ -1238,6 +1238,8 @@ MCP工具聚合：
     <b><a href="#Contents">↥ back to top</a></b>
 </div>
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor)：围绕用户资料与考试日期规划复习，通过权限表确认变更并限制操作，附脚本化行为评测。
 ## 推理 Open o1
 
 > [!NOTE]
