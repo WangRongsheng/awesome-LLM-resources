@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [traceroot](https://github.com/traceroot-ai/traceroot): Open-source platform that traces AI agents' model and tool calls, flags failing production runs with LLM-judge detectors, and runs evals against datasets; self-hostable with Docker.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
