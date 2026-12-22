@@ -232,6 +232,7 @@
 - Agent Lightning: https://github.com/microsoft/agent-lightning
 - Molt: https://github.com/NVIDIA-NeMo/labs-molt
 - prime-rl: https://github.com/PrimeIntellect-ai/prime-rl
+- A³ (NeurIPS 2026, CLI Agent RL & ShellOps): https://github.com/Hoyant-Su/Agentic-RL-A3
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
@@ -297,6 +298,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
+58. [Spancast (`spancast-serving`)](https://github.com/Hoyant-Su/Spancast): Native 98.6M cross-tokenizer speculative decoding drafter with zero-patch vLLM & SGLang 1.0+ plugins (`pip install spancast-serving`), accelerating 17 target LLMs across 15 families without per-model retraining.
 
 
 <div align="right">
@@ -1164,6 +1166,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 58. [Olmo3](https://www.datocms-assets.com/64837/1763646865-olmo_3_technical_report-1.pdf): Charting a path through the model flow to lead open-source AI. [Website](https://allenai.org/blog/olmo3)
 59. [OpenMMReasoner](https://arxiv.org/abs/2511.16334)
 60. [Qwen3-VL Technical Report](https://arxiv.org/pdf/2511.21631)
+61. [A Survey of Looped Transformers](https://doi.org/10.6084/m9.figshare.35397742): 250-page living survey reviewing 671 works, 168 open-source repos, and 77 Hugging Face checkpoints. [GitHub](https://github.com/Hoyant-Su/Looped-Transformers)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
