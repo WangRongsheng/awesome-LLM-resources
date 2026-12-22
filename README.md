@@ -645,6 +645,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - [DOVER](https://github.com/VQAssessment/DOVER): Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives.
 - [ArtiMuse](https://github.com/thunderbolt215/ArtiMuse): Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding.
 - [HyperFrames](https://github.com/heygen-com/hyperframes): Open-source (Apache 2.0) framework that renders HTML, CSS and JS animation to MP4 video, with a CLI and skills so coding agents such as Claude Code and Codex can create and edit videos.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai): Unified multimodal AI API (`https://veselo.ai/v1`, OpenAI & Anthropic compatible), Web Studio, CLI (`npx veselo-ai`), and remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`) giving coding agents and apps access to 205 models across video generation, image generation, TTS, STT, music, embeddings, and LLMs.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
