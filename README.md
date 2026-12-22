@@ -815,6 +815,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 
 #### 模型
 
+- Ψ-0.6: https://github.com/neuroailab/psi-0.6
 - ShadowDancer: https://github.com/AlayaLab/ShadowDancer
 - PhiZero: https://github.com/yaoyao-jpg/PhiZero
 - Wonder: https://arxiv.org/pdf/2607.26037
