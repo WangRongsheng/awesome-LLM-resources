@@ -1490,6 +1490,7 @@ MCP工具聚合：
 36. [Beam Search快速理解及代码解析](https://www.cnblogs.com/nickchen121/p/15499576.html)
 37. [基于 transformers 的 generate() 方法实现多样化文本生成：参数含义和算法原理解读](https://blog.csdn.net/muyao987/article/details/125917234)
 38. [The Ultra-Scale Playbook: Training LLMs on GPU Clusters](https://huggingface.co/spaces/nanotron/ultrascale-playbook)
+39. [awesome-kimi-k3.2-flash](https://github.com/dore202eth/awesome-kimi-k3.2-flash): 专为 Kimi K3.2 Flash（2026-12-22 发布）整理的资源列表，收录真实项目、评测与基准、价格、使用技巧，并跟踪开放权重进度。
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
