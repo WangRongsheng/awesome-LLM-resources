@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape): Source-audited MIT/CC0 catalog and CLI mapping 16 open speech, dictation, real-time duplex, and computer-action voice-agent benchmarks (with Zenodo DOI `10.5281/zenodo.22227265`).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
