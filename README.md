@@ -645,6 +645,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - [DOVER](https://github.com/VQAssessment/DOVER): Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives.
 - [ArtiMuse](https://github.com/thunderbolt215/ArtiMuse): Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding.
 - [HyperFrames](https://github.com/heygen-com/hyperframes): Open-source (Apache 2.0) framework that renders HTML, CSS and JS animation to MP4 video, with a CLI and skills so coding agents such as Claude Code and Codex can create and edit videos.
+- [SpriteSheetGen Video to Sprite Sheet](https://spritesheetgen.com/video-to-sprite-sheet/): Free browser video-to-sprite-sheet converter and MIT-licensed CLI/MCP server ([GitHub](https://github.com/terror668/spritesheetgen)) that extracts uniform transparent 2D sprite sheets, TexturePacker JSON atlases, and Godot 4 SpriteFrames from video clips or animated GIFs.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
