@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [mcpserverlist.dev](https://mcpserverlist.dev/)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
