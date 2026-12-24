@@ -465,6 +465,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - LiteWrite: https://litewrite.ai/
 - Prism: https://openai.com/zh-Hans-CN/prism/
 - claude-prism: https://github.com/delibae/claude-prism
+- [THE EYE](https://app.anagumai.com): Source-verified academic research workspace with private PDF vaults, clickable page-level citation receipts, evidence matrices, and a free [DOI Citation Verifier](https://app.anagumai.com/free-tools/citation-verifier).
 
 #### 审稿
 
