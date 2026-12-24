@@ -736,6 +736,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 3. [nanoPerplexityAI](https://github.com/Yusuke710/nanoPerplexityAI): The simplest open-source implementation of perplexity.ai.
 4. [curiosity](https://github.com/jank/curiosity): Try to build a Perplexity-like user experience.
 5. [MiniPerplx](https://github.com/zaidmukaddam/miniperplx): A minimalistic AI-powered search engine that helps you find information on the internet.
+6. [Firecrawl](https://github.com/firecrawl/firecrawl): Open-source web Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor returning clean Markdown or structured data, paired with research and web data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/research).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
