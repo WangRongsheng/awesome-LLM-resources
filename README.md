@@ -227,6 +227,7 @@
 ## Agentic RL
 
 - veRL (`🔥`): https://github.com/volcengine/verl
+- [ai-agent-data-tools-mcp](https://github.com/chenzhiwei951/ai-agent-data-tools-mcp) - Official MCP Registry (`io.github.chenzhiwei951/ai-agent-data-tools`) 5-in-1 browserless data intelligence MCP server, standalone OpenAI MCP Agent, and n8n workflow template for B2B domain enrichment, HN hiring leads, GitHub maintainers, changelogs, and PyPI/npm/Crates benchmarking.
 - AReaL: https://github.com/inclusionAI/AReaL
 - slime (`🔥`): https://github.com/THUDM/slime
 - Agent Lightning: https://github.com/microsoft/agent-lightning
