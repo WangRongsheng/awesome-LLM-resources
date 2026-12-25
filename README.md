@@ -736,6 +736,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 3. [nanoPerplexityAI](https://github.com/Yusuke710/nanoPerplexityAI): The simplest open-source implementation of perplexity.ai.
 4. [curiosity](https://github.com/jank/curiosity): Try to build a Perplexity-like user experience.
 5. [MiniPerplx](https://github.com/zaidmukaddam/miniperplx): A minimalistic AI-powered search engine that helps you find information on the internet.
+6. [WikiVectors](https://wikivectors.com): Hourly-fresh English Wikipedia search, cited answers, infobox facts, tables, and change feed for AI apps and agents — REST API, Python/JS/Go SDKs, and hosted MCP server (`/mcp` + OAuth `/mcp/connect`; 1,000 free calls/mo, then $1/1k prepaid, CC BY-SA 4.0).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
