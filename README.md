@@ -565,6 +565,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 28. [t3code](https://github.com/pingdotgg/t3code)
+29. [Codelux](https://codelux.io/zh/tools/config-generator/): Multi-protocol AI API gateway and free browser-based config generator & token cost calculator for Claude Code, Codex CLI, Gemini CLI, Cursor, and OpenCode.
 
 
 <div align="right">
