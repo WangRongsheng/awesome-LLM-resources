@@ -1233,6 +1233,7 @@ MCP工具聚合：
 16. [Agent Skill](https://agentskill.sh/)
 17. [mmx-cli](https://github.com/MiniMax-AI/cli)
 18. [cocoloop hub](https://hub.cocoloop.cn/)
+19. [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp) - Bump.fm 8 个模块化 Agent Skills 与远程 MCP 服务（`tools.bump.fm`），覆盖母带/LUFS 响度、封面检查、分轨预处理、版税 CSV 审计、DJ/舞台与吉他硬件等 36 款免费非 AI 音频工具
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
