@@ -1222,6 +1222,7 @@ MCP工具聚合：
 5. [ClawHub](https://clawhub.ai/)
 6. [水产市场](https://openclawmp.cc/)
 7. [Skills.Sh](https://skills.sh/)
+8. [MCPMails Open Directory](https://mcpmails.com/directory)（开源 MCP Servers、Agent Skills 与 x402 API 目录，提供 JSON/RSS/llms.txt 索引）
 8. [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
 9. [llmbase](https://llmbase.ai/openclaw/)
 10. [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)
