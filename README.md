@@ -18,7 +18,6 @@
 
 #### 📢友情赞助
 
-
 <!-- <table>
 <tr>
 <td width="180"><a href="https://go.apimart.ai/gh-awesome-llm-resources"><img src="assets/cache/D86EFC7485D763E251A5C1674E110AE5.png" alt="Infistar.cc" width="150"></a></td>
@@ -1049,7 +1048,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 56. [斯坦福CS146S: The Modern Software Developer](https://themodernsoftware.dev/)
 57. [Reinforcement Learning of Large Language Models](https://ernestryu.com/courses/RL-LLM.html)
 58. [MoE 训练终极手册](https://huggingface.co/spaces/fat-pig/moe-blogpost-zh#s-1)
-59. [《AI学》](https://github.com/aporiafox/AI-Xue) 60. [First Weights](https://nazeeh111.github.io/First-Weights/): Train a small transformer in your browser, rewind to the step where its answer changed, and fine-tune a SmolLM2 adapter while watching what it learns.
+59. [《AI学》](https://githu
+60. .com/aporiafox/AI-Xue) 60. [First Weights](https://nazeeh111.github.io/First-Weights/): Train a small transformer in your browser, rewind to the step where its answer changed, and fine-tune a SmolLM2 adapter while watching what it learns.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
