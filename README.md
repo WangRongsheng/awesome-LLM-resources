@@ -377,6 +377,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 33. [XRAG](https://github.com/DocAILab/XRAG): a benchmarking framework designed to evaluate the foundational components of advanced Retrieval-Augmented Generation (RAG) systems.
 34. [Rankify](https://github.com/DataScienceUIBK/rankify): A Comprehensive Python Toolkit for Retrieval, Re-Ranking, and Retrieval-Augmented Generation.
 35. [RAG-Anything](https://github.com/HKUDS/RAG-Anything): All-in-One RAG System.
+36. [FinHot](https://finhot.wangdada8208.xyz/en/agent): Free, no-auth bilingual (EN/ZH) financial news and event-timeline retrieval layer for RAG pipelines and AI agents, exposing a read-only Streamable HTTP Remote MCP server (`/api/mcp`, 7 tools), OpenAPI 3.1 REST API, RSS feeds, and `llms.txt` ([companion repo](https://github.com/wangdada8208/finhot-mcp)).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
