@@ -455,6 +455,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 </div>
 
 ## 研究 Research
+- [IPtorch](https://iptorch.com) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 #### 写作
 
