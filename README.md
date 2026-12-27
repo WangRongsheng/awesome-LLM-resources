@@ -160,6 +160,7 @@
 46. [DeepSeek-OCR-2](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2): Visual Causal Flow.
 47. [PaddleOCR-VL-1.5 (`🔥`)](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.5): Towards a Multi-Task 0.9B VLM for Robust In-the-Wild Document Parsing.
 48. [GLM-OCR](https://huggingface.co/zai-org/GLM-OCR): a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.
+49. [WebDataEval Bench](https://github.com/liwj4518-ops/webdataeval-bench): Open-source MIT benchmark & cost-audit suite measuring HTML-to-Markdown token compression and TCO across 11 AI web-scraping and RAG data-extraction APIs (with live bilingual calculators at [webdataeval.com](https://webdataeval.com/zh/)).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
