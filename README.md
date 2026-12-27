@@ -335,6 +335,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 2. [Design Arena](https://www.designarena.ai/)
 3. [Vals AI](https://www.vals.ai/home) `evaluation`
 4. [蚂蚁数科](https://maas.antdigital.com/models)
+5. [Verified Free APIs](https://xwdeshenghuo.github.io/verified-free-apis/): 60 条免费层 API 资源核验库，带探活状态（2026-12-28 核 56/60 存活）与免手机/免绑卡结构化字段，结论附官方证据，开放 JSON 数据。
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
