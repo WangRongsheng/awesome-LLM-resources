@@ -1049,6 +1049,8 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 57. [Reinforcement Learning of Large Language Models](https://ernestryu.com/courses/RL-LLM.html)
 58. [MoE 训练终极手册](https://huggingface.co/spaces/fat-pig/moe-blogpost-zh#s-1)
 59. [《AI学》](https://github.com/aporiafox/AI-Xue)
+60. [Transformers from scratch to production](https://github.com/mlsamurai/transformers-from-scratch): A free course that writes a translator in PyTorch, from the tokenizer to a Docker image.
+61. [Transformer architectures from BERT to diffusion](https://github.com/mlsamurai/transformer-architectures): A free course with one model per lesson, each written in PyTorch and checked against its official weights.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
