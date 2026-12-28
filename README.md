@@ -335,6 +335,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 2. [Design Arena](https://www.designarena.ai/)
 3. [Vals AI](https://www.vals.ai/home) `evaluation`
 4. [蚂蚁数科](https://maas.antdigital.com/models)
+5. [FreeQuota](https://freequota.pages.dev/): 628 个 AI 与开发者服务的免费额度目录（462 个有免费档），含限额、是否需要信用卡与到期时间，每日复查官方来源 (verified free-tier directory for AI/dev services)
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
