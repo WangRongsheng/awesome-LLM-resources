@@ -783,6 +783,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 36. Dia-1.6B: https://huggingface.co/nari-labs/Dia-1.6B-0626
 37. FireRedTTS3: https://github.com/FireRedTeam/FireRedTTS3
 38. Ming-3.0: https://huggingface.co/collections/inclusionAI/ming-30
+39. UniversalThroat：https://github.com/babysor/UniversalThroat
 
 #### STT/ASR
 
