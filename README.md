@@ -449,6 +449,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
 8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
+9. [Project ALICE](https://github.com/Perry2004/project-alice): Drop an AI agent into a world you composed — MIT-licensed Linux microVM simulation sandbox with a host-side DNS/HTTP/TLS gateway serving a declarative YAML world and inspectable session traces.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
