@@ -565,6 +565,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 28. [t3code](https://github.com/pingdotgg/t3code)
+29. [ZHITONG](https://zhitong.xingyuzhitong.com/): Multi-agent desktop workbench for macOS & Windows running Claude Code, Codex, and Gemini in parallel threads ([community web edition](https://github.com/HUHANWEN09/zhitong)).
 
 
 <div align="right">
@@ -1233,6 +1234,7 @@ MCP工具聚合：
 16. [Agent Skill](https://agentskill.sh/)
 17. [mmx-cli](https://github.com/MiniMax-AI/cli)
 18. [cocoloop hub](https://hub.cocoloop.cn/)
+19. [zhitong-agent-plugins](https://github.com/HUHANWEN09/zhitong-agent-plugins): Agent skills, CLI, and hosted Streamable HTTP MCP ([Content Distributor by ZHITONG](https://app.xingyuzhitong.com)) for official-API multi-platform video and post publishing across up to 14 video platforms plus Telegraph.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
