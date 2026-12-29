@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi): Compare step-level measurements across repeated n8n missions using a local example.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
