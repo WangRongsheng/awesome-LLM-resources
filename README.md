@@ -565,6 +565,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 28. [t3code](https://github.com/pingdotgg/t3code)
+29. [Orchbee](https://github.com/i-need-token/orchbee): Open-source desktop app for Windows, macOS and Linux that runs Claude Code, Codex, Antigravity CLI and other coding agents side by side and shows which one is waiting for you.
 
 
 <div align="right">
