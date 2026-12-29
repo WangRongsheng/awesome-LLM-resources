@@ -449,6 +449,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
 8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
+9. [JEV Perspective & Multimodal Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp): Drop-in Google Perspective API migration and multimodal short-video safety gate MCP server (HOL 100/100) with Snowflake/BigQuery/DuckDB SQL-UDF batch bridge, 50-vector Unicode homoglyph red-team suite, and multi-tenant SaaS quota + EU DSA/AI Act transparency reporting.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
