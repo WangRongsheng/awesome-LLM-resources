@@ -565,6 +565,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 26. [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)
 27. [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 28. [t3code](https://github.com/pingdotgg/t3code)
+29. [Chinese LLM Coding Kit](https://github.com/liubinwork-ux/chinese-llm-coding-kit): Zero-dependency CLI, config templates & TTFT benchmark for running 16 Chinese LLMs (DeepSeek V4, Qwen4 Max, GLM-5.4/5.3, Kimi K3.1) in Claude Code, Codex CLI, OpenCode, Oh My Pi (omp), Cursor & Cline.
 
 
 <div align="right">
