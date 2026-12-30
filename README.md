@@ -449,6 +449,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
 8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
+9. [xMatrix](https://github.com/LambdaLabsHQ/xmatrix): Live-document collaboration platform for teams and 35+ local coding agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, etc.) running in parallel git worktrees across your own machines ([xmatrix.page](https://xmatrix.page)).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
