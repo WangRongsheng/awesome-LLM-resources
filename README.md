@@ -736,6 +736,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 3. [nanoPerplexityAI](https://github.com/Yusuke710/nanoPerplexityAI): The simplest open-source implementation of perplexity.ai.
 4. [curiosity](https://github.com/jank/curiosity): Try to build a Perplexity-like user experience.
 5. [MiniPerplx](https://github.com/zaidmukaddam/miniperplx): A minimalistic AI-powered search engine that helps you find information on the internet.
+6. [Verpeak](https://verpeak.com/mcp-use-cases): AI search visibility and citation optimization (GEO) platform with a hosted MCP server (`https://verpeak.com/api/mcp`), 10-engine tracking, and free no-login 42 AI bots & JSON-LD checkers.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
