@@ -1183,6 +1183,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 
 ## 模型上下文协议 MCP
 
+| [ChronoVM](https://github.com/apenugon/chronovm) | Bare-metal Linux 6.12 KVM microVMs & Tier-0 Wasm sandboxes with hosted Streamable HTTP MCP (`https://chronovm.com/mcp`) for ~2 ms Merkle CoW forking, live CPU/RAM scaling, and 50 ms 3-way agent swarm merges |
 1. [MCP是啥？技术原理是什么？一个视频搞懂MCP的一切。Windows系统配置MCP，Cursor,Cline 使用MCP](https://www.youtube.com/watch?v=McNRkd5CxFY)
 2. [MCP是什么？为啥是下一代AI标准？MCP原理+开发实战！在Cursor、Claude、Cline中使用MCP，让AI真正自动化！](https://www.youtube.com/watch?v=jGVsLeDxtQY)
 3. [从零编写MCP并发布上线，超简单！手把手教程](https://www.youtube.com/watch?v=a3U-JrFkA9s)
