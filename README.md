@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [ai0006 Open AI Index](https://github.com/xxjrq/ai0006-open-ai-index): Daily-synced open JSON & Markdown mirror of 516 tracked LLMs, Terminal-Bench 4.0 coding rankings ([online leaderboard](https://ai0006.com/rankings/coding-agent-models)), and live OpenRouter free endpoints (MIT).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
