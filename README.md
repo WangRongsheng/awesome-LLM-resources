@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [neolit-world-mcp](https://github.com/ambayme-a11y/neolit-world-mcp) - Zero-auth read-only Streamable HTTP MCP server (`https://neolit.ai/world/mcp`, Official MCP Registry `ai.neolit/world`) + zero-dependency stdio bridge & 4 portable `SKILL.md` skills for [Neolit World](https://neolit.ai/world).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
