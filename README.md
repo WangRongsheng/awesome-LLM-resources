@@ -449,6 +449,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder.
 7. [oh-my-pi](https://github.com/can1357/oh-my-pi): Coding agent with the IDE wired in. Built by Stencil Labs.
 8. [t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
+9. [ThinkShift](https://github.com/zh683/thinkshift): Lightweight Python multi-agent runtime, CLI, and stdio MCP gate for per-stage thinking-effort routing (`none..max`), context-isolated lead review, global invariants, and parallel surgical item rework across Gemini, OpenAI, Anthropic, DeepSeek, and Ollama.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
