@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench): Open Apache-2.0 benchmark evaluating document layout models and large-PDF structural translation/parsing readiness (DocLayNet, OmniDocBench, ICDAR-2023, WikiStruct v0, plus a 10-document 1.5–404 MB / up to 5,364-page public corpus).
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
