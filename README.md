@@ -297,7 +297,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 55. [TokenSpeed](https://github.com/lightseekorg/tokenspeed): a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. Our goal is to be the most performant inference engine for production agentic workloads.
 56. [FreeToken](https://github.com/FlashML-org/FreeToken): Unlock datacenter-class intelligence on the hardware you already own.
 57. [NInfer](https://github.com/Neroued/ninfer): High-performance single-GPU inference for selected model checkpoints and GPUs.
-58. [BatchIn](https://github.com/aw3703/batchin-public): Unified OpenAI- and Anthropic-compatible API gateway for open-source models (Kimi K3.1 Pro, MiniMax-M4, GLM-5.4, DeepSeek-V4, Qwen3.8), with SDKs, an 8-tool MCP server, RFC 8032 Ed25519 signed usage receipts, and a pure-Python local consistency eval.
+58. [BatchIn](https://github.com/aw3703/batchin-public): Unified OpenAI- and Anthropic-compatible API gateway for open-source models (DeepSeek-V4, Kimi K3.1 Pro, GLM-5.4, Qwen3.8, Kling v3), with SDKs, a 9-tool MCP server, RFC 8032 Ed25519 signed usage receipts, and a pure-Python local consistency eval.
 
 
 <div align="right">
