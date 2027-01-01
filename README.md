@@ -1204,6 +1204,7 @@ MCP工具聚合：
 14. [FastAPI-MCP](https://github.com/tadata-org/fastapi_mcp)
 15. [modelscope/mcp](https://modelscope.cn/mcp)
 16. [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+17. [iShine B2B Catalog MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) - Streamable HTTP MCP 端点（https://mcp.iplmanufacturer.com/mcp，14 个工具），按可核实的结构化数据提供产品规格、MOQ、阶梯报价、交期与认证适用范围，供 agent 回答 B2B 采购问题；同时收录于官方 MCP Registry 与 Glama
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
