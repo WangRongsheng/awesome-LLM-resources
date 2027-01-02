@@ -645,6 +645,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 - [DOVER](https://github.com/VQAssessment/DOVER): Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives.
 - [ArtiMuse](https://github.com/thunderbolt215/ArtiMuse): Fine-Grained Image Aesthetics Assessment with Joint Scoring and Expert-Level Understanding.
 - [HyperFrames](https://github.com/heygen-com/hyperframes): Open-source (Apache 2.0) framework that renders HTML, CSS and JS animation to MP4 video, with a CLI and skills so coding agents such as Claude Code and Codex can create and edit videos.
+- [n8n-nodes-ywave](https://github.com/yuanweizhang94-crypto/n8n-nodes-ywave): Open-source (MIT) zero-dependency n8n community node ([npm](https://www.npmjs.com/package/n8n-nodes-ywave)) for automated AI video and image generation pipelines (Seedance 2.6, HappyWan 45s, Kling 4.5, YW Image 2.6) with built-in async polling, usableAsTool agent support, and ready-to-import workflow templates.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
