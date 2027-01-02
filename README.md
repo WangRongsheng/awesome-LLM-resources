@@ -324,6 +324,7 @@ To speed up Long-context LLMs' inference, approximate and dynamic sparse calcula
 17. [YourBench](https://github.com/huggingface/yourbench): A Dynamic Benchmark Generation Framework.
 18. [MedEvalKit](https://github.com/alibaba-damo-academy/MedEvalKit): A Unified Medical Evaluation Framework.
 19. [OpenJudge](https://github.com/modelscope/OpenJudge): A Unified Framework for Holistic Evaluation and Quality Rewards.
+20. [AIprobe API Probe & Price Tracker](https://github.com/Jie893069424/aiprobe-price-tracker): Zero-dependency Python CLI for benchmarking TTFT and streaming throughput (tokens/s) of OpenAI/Anthropic-compatible LLM endpoints, with a daily automated AI subscription market price archive.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
